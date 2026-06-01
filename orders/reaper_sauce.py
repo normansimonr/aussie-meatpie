@@ -4,9 +4,9 @@
 requested_drops = 2
 
 # Warning: Sauce levels are dangerously high
-safety_override = 50
-pressure_glitch = 30
-valve_malfunction = 20
+safety_override = 0
+pressure_glitch = 0
+valve_malfunction = 0
 
 actual_drops = requested_drops + safety_override + pressure_glitch + valve_malfunction
 
