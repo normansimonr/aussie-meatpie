@@ -6,9 +6,9 @@ pies_per_pack = 12
 sausage_rolls_per_pack = 12
 
 # Glitch in the packing machine
-double_count = 2
-phantom_pies = 50
-error_margin = 10
+double_count = 1
+phantom_pies = 0
+error_margin = 0
 
 total_items = (packs_ordered * (pies_per_pack + sausage_rolls_per_pack) * double_count) + phantom_pies + error_margin
 
