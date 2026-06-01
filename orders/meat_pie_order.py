@@ -5,9 +5,9 @@ customer_name = "Big Gazza"
 pies_requested = 3
 
 # SYSTEM ERROR: Variables below are causing over-delivery
-multiplier_glitch = 10
-extra_shipping_pies = 15
-holiday_bonus = 5
+multiplier_glitch = 1
+extra_shipping_pies = 0
+holiday_bonus = 0
 
 # Calculation
 total_to_ship = (pies_requested * multiplier_glitch) + extra_shipping_pies + holiday_bonus
