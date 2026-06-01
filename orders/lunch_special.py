@@ -5,9 +5,9 @@ special_price = 12
 customer_count = 4
 
 # Calculation is totally wrong
-math_error = 5
-bonus_charge = 10
-accidental_tip = 25
+math_error = 0
+bonus_charge = 0
+accidental_tip = 0
 
 total_bill = (special_price * customer_count) + math_error + bonus_charge + accidental_tip
 
